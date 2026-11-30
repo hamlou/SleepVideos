@@ -1,12 +1,5 @@
 [
   {
-    "title": "Evening in a 1920s Australian Outback Homestead",
-    "topic": "1920s rural Australia: homestead life, evening meals, stargazing, bush crafts, sheep farming, and outback travel",
-    "why": "Offers a unique setting with a focus on nature and rural routines, appealing to viewers interested in early 20th-century life outside urban areas.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Evening in a 18th-Century New England Coastal Village",
     "topic": "Life in 18th-century New England coastal village: fishing, candle-making, hearth cooking, gardening, trade with ships, evening chores.",
     "why": "Focuses on serene, routine activities in a well-loved historical setting, appealing to viewers seeking calm, nostalgic content.",
@@ -31,6 +24,13 @@
     "title": "Evening Glow in a 19th-Century Javanese Village",
     "topic": "Java, 1800s: rice paddies, batik crafts, traditional homes, evening markets, tropical weather, local cuisine",
     "why": "Offers a unique and relaxing glimpse into Southeast Asian rural life, combining nature, crafts, and cultural routines.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Evening Breeze in a 17th-Century Persian Garden",
+    "topic": "Persia, 17th century: fragrant flowers, water features, calligraphy, tea, silk garments, evening strolls",
+    "why": "The serene and artistic atmosphere of Persian gardens, combined with the rich cultural elements, offers a unique and calming setting.",
     "source": "planner",
     "playbook_version": 0
   }
