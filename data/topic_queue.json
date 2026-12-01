@@ -1,12 +1,5 @@
 [
   {
-    "title": "Evening in a 18th-Century New England Coastal Village",
-    "topic": "Life in 18th-century New England coastal village: fishing, candle-making, hearth cooking, gardening, trade with ships, evening chores.",
-    "why": "Focuses on serene, routine activities in a well-loved historical setting, appealing to viewers seeking calm, nostalgic content.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Evening Calm in a 19th-Century Scottish Croft",
     "topic": "19th-century Scottish Highlands, focusing on hearth cooking, wool spinning, peat fires, evening chores, and starry skies",
     "why": "Combines rustic charm with cozy routines, appealing to listeners seeking tranquility and historical warmth",
@@ -31,6 +24,13 @@
     "title": "Evening Breeze in a 17th-Century Persian Garden",
     "topic": "Persia, 17th century: fragrant flowers, water features, calligraphy, tea, silk garments, evening strolls",
     "why": "The serene and artistic atmosphere of Persian gardens, combined with the rich cultural elements, offers a unique and calming setting.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Twilight in a 19th-Century Russian Dacha",
+    "topic": "19th-century Russian countryside, evening routines, samovar tea, folk songs, garden harvest, candlelight",
+    "why": "Combines cozy domesticity with cultural richness, appealing to relaxation and historical curiosity.",
     "source": "planner",
     "playbook_version": 0
   }
