@@ -1,12 +1,5 @@
 [
   {
-    "title": "Evening Calm in a 19th-Century Scottish Croft",
-    "topic": "19th-century Scottish Highlands, focusing on hearth cooking, wool spinning, peat fires, evening chores, and starry skies",
-    "why": "Combines rustic charm with cozy routines, appealing to listeners seeking tranquility and historical warmth",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "A Serene Evening in a 15th-Century Korean Hanok Village",
     "topic": "15th-century Korea: hanok homes, kimchi preparation, rice farming, hanbok weaving, tea ceremonies, and evening market strolls",
     "why": "Offers a unique, tranquil glimpse into traditional Korean life, blending cultural richness with soothing routines.",
@@ -31,6 +24,13 @@
     "title": "Twilight in a 19th-Century Russian Dacha",
     "topic": "19th-century Russian countryside, evening routines, samovar tea, folk songs, garden harvest, candlelight",
     "why": "Combines cozy domesticity with cultural richness, appealing to relaxation and historical curiosity.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Evening in a 14th-Century Flemish Weaver's Cottage",
+    "topic": "Flanders, 14th century: weaving, hearth cooking, candle making, herbal remedies, garden tending, evening markets",
+    "why": "Focuses on cozy domestic life and crafts, avoiding religious or conflict themes, with a unique regional setting.",
     "source": "planner",
     "playbook_version": 0
   }
