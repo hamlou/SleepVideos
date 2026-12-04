@@ -1,12 +1,5 @@
 [
   {
-    "title": "A Serene Evening in a 15th-Century Korean Hanok Village",
-    "topic": "15th-century Korea: hanok homes, kimchi preparation, rice farming, hanbok weaving, tea ceremonies, and evening market strolls",
-    "why": "Offers a unique, tranquil glimpse into traditional Korean life, blending cultural richness with soothing routines.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Evening Glow in a 19th-Century Javanese Village",
     "topic": "Java, 1800s: rice paddies, batik crafts, traditional homes, evening markets, tropical weather, local cuisine",
     "why": "Offers a unique and relaxing glimpse into Southeast Asian rural life, combining nature, crafts, and cultural routines.",
@@ -31,6 +24,13 @@
     "title": "Evening in a 14th-Century Flemish Weaver's Cottage",
     "topic": "Flanders, 14th century: weaving, hearth cooking, candle making, herbal remedies, garden tending, evening markets",
     "why": "Focuses on cozy domestic life and crafts, avoiding religious or conflict themes, with a unique regional setting.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Sunset Over a Mayan Village",
+    "topic": "Evening routines in a 9th-century Mayan village: cooking, weaving, pottery, trade, and family life",
+    "why": "Offers a unique glimpse into pre-Columbian Mesoamerican life, focusing on peaceful daily activities in a culturally rich setting.",
     "source": "planner",
     "playbook_version": 0
   }
