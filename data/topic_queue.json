@@ -1,12 +1,5 @@
 [
   {
-    "title": "Evening Glow in a 19th-Century Javanese Village",
-    "topic": "Java, 1800s: rice paddies, batik crafts, traditional homes, evening markets, tropical weather, local cuisine",
-    "why": "Offers a unique and relaxing glimpse into Southeast Asian rural life, combining nature, crafts, and cultural routines.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Evening Breeze in a 17th-Century Persian Garden",
     "topic": "Persia, 17th century: fragrant flowers, water features, calligraphy, tea, silk garments, evening strolls",
     "why": "The serene and artistic atmosphere of Persian gardens, combined with the rich cultural elements, offers a unique and calming setting.",
@@ -31,6 +24,13 @@
     "title": "Sunset Over a Mayan Village",
     "topic": "Evening routines in a 9th-century Mayan village: cooking, weaving, pottery, trade, and family life",
     "why": "Offers a unique glimpse into pre-Columbian Mesoamerican life, focusing on peaceful daily activities in a culturally rich setting.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Evening Glow in a 19th-Century Javanese Village",
+    "topic": "19th-century Java, Indonesia: village life, batik crafting, rice farming, traditional music, local cuisine, and evening markets",
+    "why": "Combines cultural richness with serene rural life, offering a unique and calming perspective on a less-explored historical setting.",
     "source": "planner",
     "playbook_version": 0
   }
