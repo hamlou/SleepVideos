@@ -1,12 +1,5 @@
 [
   {
-    "title": "Twilight in a 19th-Century Russian Dacha",
-    "topic": "19th-century Russian countryside, evening routines, samovar tea, folk songs, garden harvest, candlelight",
-    "why": "Combines cozy domesticity with cultural richness, appealing to relaxation and historical curiosity.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Evening in a 14th-Century Flemish Weaver's Cottage",
     "topic": "Flanders, 14th century: weaving, hearth cooking, candle making, herbal remedies, garden tending, evening markets",
     "why": "Focuses on cozy domestic life and crafts, avoiding religious or conflict themes, with a unique regional setting.",
@@ -31,6 +24,13 @@
     "title": "Evening in a 19th-Century Moroccan Medina",
     "topic": "19th-century Morocco: bustling souks, fragrant tagines, artisans crafting leather, weaving carpets, sipping mint tea, starlit rooftops",
     "why": "Rich sensory details and cultural allure of Morocco create a soothing yet engaging atmosphere",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Lamplight in a Heian-Era Japanese Home",
+    "topic": "Heian-period Kyoto, 11th century: evening meals, layered clothing, ink and paper, household attendants’ routines, garden sounds, and sleeping arrangements.",
+    "why": "A less familiar era offers gentle domestic detail and a fresh angle on Japanese history.",
     "source": "planner",
     "playbook_version": 0
   }
