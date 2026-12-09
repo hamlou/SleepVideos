@@ -1,12 +1,5 @@
 [
   {
-    "title": "Sunset Over a Mayan Village",
-    "topic": "Evening routines in a 9th-century Mayan village: cooking, weaving, pottery, trade, and family life",
-    "why": "Offers a unique glimpse into pre-Columbian Mesoamerican life, focusing on peaceful daily activities in a culturally rich setting.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Evening Glow in a 19th-Century Javanese Village",
     "topic": "19th-century Java, Indonesia: village life, batik crafting, rice farming, traditional music, local cuisine, and evening markets",
     "why": "Combines cultural richness with serene rural life, offering a unique and calming perspective on a less-explored historical setting.",
@@ -31,6 +24,13 @@
     "title": "Evening in a 19th-Century Moroccan Medina",
     "topic": "19th-century Moroccan medina: bustling souks, traditional cuisine, intricate crafts, serene riad courtyards, and evening calls to prayer (excluded)",
     "why": "This topic offers a rich sensory experience with a focus on vibrant culture and daily life, aligning with popular interest in exotic historical settings.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Evening Shadows in a 16th-Century Aztec Village",
+    "topic": "16th-century Aztec village, Mexico: homes, food preparation, crafts, trade, nature, daily routines",
+    "why": "Focuses on a unique and less explored era and region, offering a calming narrative with rich cultural details.",
     "source": "planner",
     "playbook_version": 0
   }
