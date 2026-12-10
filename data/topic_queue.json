@@ -1,12 +1,5 @@
 [
   {
-    "title": "Evening Glow in a 19th-Century Javanese Village",
-    "topic": "19th-century Java, Indonesia: village life, batik crafting, rice farming, traditional music, local cuisine, and evening markets",
-    "why": "Combines cultural richness with serene rural life, offering a unique and calming perspective on a less-explored historical setting.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Evening in a 19th-Century Moroccan Medina",
     "topic": "19th-century Morocco: bustling souks, fragrant tagines, artisans crafting leather, weaving carpets, sipping mint tea, starlit rooftops",
     "why": "Rich sensory details and cultural allure of Morocco create a soothing yet engaging atmosphere",
@@ -31,6 +24,13 @@
     "title": "Evening Shadows in a 16th-Century Aztec Village",
     "topic": "16th-century Aztec village, Mexico: homes, food preparation, crafts, trade, nature, daily routines",
     "why": "Focuses on a unique and less explored era and region, offering a calming narrative with rich cultural details.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Evening in a 19th-Century Moroccan Medina",
+    "topic": "19th-century Morocco: bustling markets, traditional cuisine, intricate crafts, serene riad courtyards, and evening calls to prayer (excluded)",
+    "why": "Combines exoticism with cozy, intimate settings, appealing to viewers seeking relaxation and cultural immersion.",
     "source": "planner",
     "playbook_version": 0
   }
