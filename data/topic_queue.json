@@ -1,12 +1,5 @@
 [
   {
-    "title": "Evening in a 19th-Century Moroccan Medina",
-    "topic": "19th-century Morocco: bustling souks, fragrant tagines, artisans crafting leather, weaving carpets, sipping mint tea, starlit rooftops",
-    "why": "Rich sensory details and cultural allure of Morocco create a soothing yet engaging atmosphere",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Lamplight in a Heian-Era Japanese Home",
     "topic": "Heian-period Kyoto, 11th century: evening meals, layered clothing, ink and paper, household attendants’ routines, garden sounds, and sleeping arrangements.",
     "why": "A less familiar era offers gentle domestic detail and a fresh angle on Japanese history.",
@@ -31,6 +24,13 @@
     "title": "Evening in a 19th-Century Moroccan Medina",
     "topic": "19th-century Morocco: bustling markets, traditional cuisine, intricate crafts, serene riad courtyards, and evening calls to prayer (excluded)",
     "why": "Combines exoticism with cozy, intimate settings, appealing to viewers seeking relaxation and cultural immersion.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Evening Whispers in a 19th-Century Canadian Lumber Camp",
+    "topic": "19th-century Canadian lumber camp: log cabins, hearty meals, axe sharpening, storytelling, lantern-lit paths, pine forests",
+    "why": "Combines rustic charm with cozy routines, appealing to nature and history lovers.",
     "source": "planner",
     "playbook_version": 0
   }
