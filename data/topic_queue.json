@@ -1,12 +1,5 @@
 [
   {
-    "title": "Evening in a 19th-Century Moroccan Medina",
-    "topic": "19th-century Morocco: bustling markets, traditional cuisine, intricate crafts, serene riad courtyards, and evening calls to prayer (excluded)",
-    "why": "Combines exoticism with cozy, intimate settings, appealing to viewers seeking relaxation and cultural immersion.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Evening Whispers in a 19th-Century Canadian Lumber Camp",
     "topic": "19th-century Canadian lumber camp: log cabins, hearty meals, axe sharpening, storytelling, lantern-lit paths, pine forests",
     "why": "Combines rustic charm with cozy routines, appealing to nature and history lovers.",
@@ -31,6 +24,13 @@
     "title": "Evening in a 18th-Century Cape Town Trading Post",
     "topic": "Cape Town, 1700s: trade goods, cooking over open fires, candle-making, herbal remedies, letter-writing, stargazing",
     "why": "Combines exotic trade setting with cozy domestic routines, appealing to both adventure and relaxation.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Evening in a 19th-Century Brazilian Coffee Fazenda",
+    "topic": "19th-century Brazil, coffee plantation life, evening meals, candle-making, night-time harvesting, stargazing, and leisure activities",
+    "why": "Combines a unique setting with a focus on calming, routine activities, appealing to listeners interested in South American history and plantation life.",
     "source": "planner",
     "playbook_version": 0
   }
