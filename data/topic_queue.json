@@ -1,12 +1,5 @@
 [
   {
-    "title": "Evening Whispers in a 19th-Century Canadian Lumber Camp",
-    "topic": "19th-century Canadian lumber camp: log cabins, hearty meals, axe sharpening, storytelling, lantern-lit paths, pine forests",
-    "why": "Combines rustic charm with cozy routines, appealing to nature and history lovers.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Evening Shadows in a 19th-Century Caribbean Plantation",
     "topic": "19th-century Caribbean sugar plantation: cooking, crafts, trade, travel, weather, nature, routines",
     "why": "Tropical settings and plantation life offer a unique, soothing atmosphere with a focus on nature and daily routines.",
@@ -31,6 +24,13 @@
     "title": "Evening in a 19th-Century Brazilian Coffee Fazenda",
     "topic": "19th-century Brazil, coffee plantation life, evening meals, candle-making, night-time harvesting, stargazing, and leisure activities",
     "why": "Combines a unique setting with a focus on calming, routine activities, appealing to listeners interested in South American history and plantation life.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Evening in a 19th-Century Brazilian Coffee Fazenda",
+    "topic": "19th-century Brazil, coffee fazenda: harvesting, processing, evening meals, leisure activities, night routines, and nature sounds",
+    "why": "Combines the allure of a tropical setting with the comforting rhythms of rural life, offering a unique and soothing historical experience.",
     "source": "planner",
     "playbook_version": 0
   }
