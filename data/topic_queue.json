@@ -1,12 +1,5 @@
 [
   {
-    "title": "Evening Shadows in a 19th-Century Caribbean Plantation",
-    "topic": "19th-century Caribbean sugar plantation: cooking, crafts, trade, travel, weather, nature, routines",
-    "why": "Tropical settings and plantation life offer a unique, soothing atmosphere with a focus on nature and daily routines.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Lamplight in a 19th-Century Kyoto Machiya",
     "topic": "Kyoto, Japan, late 19th century: townhouse kitchens, tatami care, charcoal braziers, neighborhood shops closing, evening meals, and rain on wooden lanes.",
     "why": "A cozy domestic setting with tactile details and a distinct place-and-era hook.",
@@ -31,6 +24,13 @@
     "title": "Evening in a 19th-Century Brazilian Coffee Fazenda",
     "topic": "19th-century Brazil, coffee fazenda: harvesting, processing, evening meals, leisure activities, night routines, and nature sounds",
     "why": "Combines the allure of a tropical setting with the comforting rhythms of rural life, offering a unique and soothing historical experience.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Twilight in a 19th-Century Brazilian Coffee Fazenda",
+    "topic": "19th-century Brazil, coffee plantation life, evening routines, candlelit dinners, night-time nature sounds, starry skies",
+    "why": "This topic offers a unique setting with a focus on the calming aspects of plantation life, nature, and evening rituals, which aligns with the channel's theme and has proven popular with viewers.",
     "source": "planner",
     "playbook_version": 0
   }
