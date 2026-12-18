@@ -1,12 +1,5 @@
 [
   {
-    "title": "Lamplight in a 19th-Century Kyoto Machiya",
-    "topic": "Kyoto, Japan, late 19th century: townhouse kitchens, tatami care, charcoal braziers, neighborhood shops closing, evening meals, and rain on wooden lanes.",
-    "why": "A cozy domestic setting with tactile details and a distinct place-and-era hook.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Evening in a 18th-Century Cape Town Trading Post",
     "topic": "Cape Town, 1700s: trade goods, cooking over open fires, candle-making, herbal remedies, letter-writing, stargazing",
     "why": "Combines exotic trade setting with cozy domestic routines, appealing to both adventure and relaxation.",
@@ -31,6 +24,13 @@
     "title": "Twilight in a 19th-Century Brazilian Coffee Fazenda",
     "topic": "19th-century Brazil, coffee plantation life, evening routines, candlelit dinners, night-time nature sounds, starry skies",
     "why": "This topic offers a unique setting with a focus on the calming aspects of plantation life, nature, and evening rituals, which aligns with the channel's theme and has proven popular with viewers.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Sunset in a 16th-Century Aztec Village",
+    "topic": "16th-century Aztec village, evening routines, food preparation, crafts, travel, weather, nature",
+    "why": "Focuses on a unique and visually rich setting with a strong emphasis on daily life, aligning with the channel's calm and educational tone.",
     "source": "planner",
     "playbook_version": 0
   }
