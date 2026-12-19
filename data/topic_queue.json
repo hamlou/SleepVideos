@@ -1,12 +1,5 @@
 [
   {
-    "title": "Evening in a 18th-Century Cape Town Trading Post",
-    "topic": "Cape Town, 1700s: trade goods, cooking over open fires, candle-making, herbal remedies, letter-writing, stargazing",
-    "why": "Combines exotic trade setting with cozy domestic routines, appealing to both adventure and relaxation.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Evening in a 19th-Century Brazilian Coffee Fazenda",
     "topic": "19th-century Brazil, coffee plantation life, evening meals, candle-making, night-time harvesting, stargazing, and leisure activities",
     "why": "Combines a unique setting with a focus on calming, routine activities, appealing to listeners interested in South American history and plantation life.",
@@ -31,6 +24,13 @@
     "title": "Sunset in a 16th-Century Aztec Village",
     "topic": "16th-century Aztec village, evening routines, food preparation, crafts, travel, weather, nature",
     "why": "Focuses on a unique and visually rich setting with a strong emphasis on daily life, aligning with the channel's calm and educational tone.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Evening in a 19th-Century Brazilian Coffee Fazenda",
+    "topic": "19th-century Brazil, coffee plantation life, evening meals, crafts, travel, weather, nature",
+    "why": "This topic offers a unique glimpse into a specific historical setting, focusing on the serene and routine aspects of life on a coffee plantation, which aligns with the channel's calming and educational tone.",
     "source": "planner",
     "playbook_version": 0
   }
