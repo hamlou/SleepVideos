@@ -1,13 +1,6 @@
 [
   {
     "title": "Evening in a 19th-Century Brazilian Coffee Fazenda",
-    "topic": "19th-century Brazil, coffee plantation life, evening meals, candle-making, night-time harvesting, stargazing, and leisure activities",
-    "why": "Combines a unique setting with a focus on calming, routine activities, appealing to listeners interested in South American history and plantation life.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
-    "title": "Evening in a 19th-Century Brazilian Coffee Fazenda",
     "topic": "19th-century Brazil, coffee fazenda: harvesting, processing, evening meals, leisure activities, night routines, and nature sounds",
     "why": "Combines the allure of a tropical setting with the comforting rhythms of rural life, offering a unique and soothing historical experience.",
     "source": "planner",
@@ -31,6 +24,13 @@
     "title": "Evening in a 19th-Century Brazilian Coffee Fazenda",
     "topic": "19th-century Brazil, coffee plantation life, evening meals, crafts, travel, weather, nature",
     "why": "This topic offers a unique glimpse into a specific historical setting, focusing on the serene and routine aspects of life on a coffee plantation, which aligns with the channel's calming and educational tone.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Evening in a 18th-Century Vietnamese Riverside Village",
+    "topic": "Life in an 18th-century Vietnamese riverside village, focusing on fishing, rice farming, silk weaving, cooking, and river travel",
+    "why": "Offers a serene, culturally rich setting with unique daily routines and a peaceful natural backdrop.",
     "source": "planner",
     "playbook_version": 0
   }
