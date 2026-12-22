@@ -1,12 +1,5 @@
 [
   {
-    "title": "Twilight in a 19th-Century Brazilian Coffee Fazenda",
-    "topic": "19th-century Brazil, coffee plantation life, evening routines, candlelit dinners, night-time nature sounds, starry skies",
-    "why": "This topic offers a unique setting with a focus on the calming aspects of plantation life, nature, and evening rituals, which aligns with the channel's theme and has proven popular with viewers.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Sunset in a 16th-Century Aztec Village",
     "topic": "16th-century Aztec village, evening routines, food preparation, crafts, travel, weather, nature",
     "why": "Focuses on a unique and visually rich setting with a strong emphasis on daily life, aligning with the channel's calm and educational tone.",
@@ -31,6 +24,13 @@
     "title": "Twilight in a 19th-Century Ceylon Tea Plantation",
     "topic": "19th-century Ceylon: tea harvesting, colonial bungalows, evening meals, local crafts, tropical gardens, and nighttime rituals.",
     "why": "Combines colonial history, tropical setting, and daily routines for a soothing, unique narrative.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Twilight in a 17th-Century Thai Floating Village",
+    "topic": "17th-century Ayutthaya, Thailand: stilt houses, fishing, boat travel, silk weaving, tropical weather, evening markets",
+    "why": "Unique setting with a focus on aquatic life and Southeast Asian culture, offering a fresh perspective on daily routines.",
     "source": "planner",
     "playbook_version": 0
   }
