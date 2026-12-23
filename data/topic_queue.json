@@ -1,12 +1,5 @@
 [
   {
-    "title": "Sunset in a 16th-Century Aztec Village",
-    "topic": "16th-century Aztec village, evening routines, food preparation, crafts, travel, weather, nature",
-    "why": "Focuses on a unique and visually rich setting with a strong emphasis on daily life, aligning with the channel's calm and educational tone.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Evening in a 19th-Century Brazilian Coffee Fazenda",
     "topic": "19th-century Brazil, coffee plantation life, evening meals, crafts, travel, weather, nature",
     "why": "This topic offers a unique glimpse into a specific historical setting, focusing on the serene and routine aspects of life on a coffee plantation, which aligns with the channel's calming and educational tone.",
@@ -31,6 +24,13 @@
     "title": "Twilight in a 17th-Century Thai Floating Village",
     "topic": "17th-century Ayutthaya, Thailand: stilt houses, fishing, boat travel, silk weaving, tropical weather, evening markets",
     "why": "Unique setting with a focus on aquatic life and Southeast Asian culture, offering a fresh perspective on daily routines.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Twilight in a 19th-Century Mongolian Ger Camp",
+    "topic": "19th-century Mongolia: nomadic life, herding routines, felt crafts, evening meals, stargazing, campfire stories",
+    "why": "Offers a unique, tranquil setting with a focus on nature and traditional nomadic routines, appealing to viewers seeking calm, exotic historical atmospheres.",
     "source": "planner",
     "playbook_version": 0
   }
