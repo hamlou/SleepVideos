@@ -1,12 +1,5 @@
 [
   {
-    "title": "Evening in a 19th-Century Brazilian Coffee Fazenda",
-    "topic": "19th-century Brazil, coffee plantation life, evening meals, crafts, travel, weather, nature",
-    "why": "This topic offers a unique glimpse into a specific historical setting, focusing on the serene and routine aspects of life on a coffee plantation, which aligns with the channel's calming and educational tone.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Evening in a 18th-Century Vietnamese Riverside Village",
     "topic": "Life in an 18th-century Vietnamese riverside village, focusing on fishing, rice farming, silk weaving, cooking, and river travel",
     "why": "Offers a serene, culturally rich setting with unique daily routines and a peaceful natural backdrop.",
@@ -31,6 +24,13 @@
     "title": "Twilight in a 19th-Century Mongolian Ger Camp",
     "topic": "19th-century Mongolia: nomadic life, herding routines, felt crafts, evening meals, stargazing, campfire stories",
     "why": "Offers a unique, tranquil setting with a focus on nature and traditional nomadic routines, appealing to viewers seeking calm, exotic historical atmospheres.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Moonlight on a 15th-Century Swahili Coast",
+    "topic": "15th-century Swahili Coast village: fishing, coral stone homes, trade goods, coconut groves, dhow boats, evening markets",
+    "why": "Unique setting with rich cultural blend, focusing on peaceful coastal life and trade, appealing to diverse audiences",
     "source": "planner",
     "playbook_version": 0
   }
