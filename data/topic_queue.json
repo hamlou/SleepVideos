@@ -1,12 +1,5 @@
 [
   {
-    "title": "Evening in a 18th-Century Vietnamese Riverside Village",
-    "topic": "Life in an 18th-century Vietnamese riverside village, focusing on fishing, rice farming, silk weaving, cooking, and river travel",
-    "why": "Offers a serene, culturally rich setting with unique daily routines and a peaceful natural backdrop.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Twilight in a 19th-Century Ceylon Tea Plantation",
     "topic": "19th-century Ceylon: tea harvesting, colonial bungalows, evening meals, local crafts, tropical gardens, and nighttime rituals.",
     "why": "Combines colonial history, tropical setting, and daily routines for a soothing, unique narrative.",
@@ -31,6 +24,13 @@
     "title": "Moonlight on a 15th-Century Swahili Coast",
     "topic": "15th-century Swahili Coast village: fishing, coral stone homes, trade goods, coconut groves, dhow boats, evening markets",
     "why": "Unique setting with rich cultural blend, focusing on peaceful coastal life and trade, appealing to diverse audiences",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Twilight in a 19th-Century Ceylon Tea Plantation",
+    "topic": "19th-Century Ceylon Tea Plantation: tea processing, evening meals, worker routines, nature sounds, plantation layout",
+    "why": "Combines serene natural setting with unique cultural and historical elements, appealing to relaxation and curiosity.",
     "source": "planner",
     "playbook_version": 0
   }
