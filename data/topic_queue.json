@@ -1,12 +1,5 @@
 [
   {
-    "title": "Twilight in a 19th-Century Ceylon Tea Plantation",
-    "topic": "19th-century Ceylon: tea harvesting, colonial bungalows, evening meals, local crafts, tropical gardens, and nighttime rituals.",
-    "why": "Combines colonial history, tropical setting, and daily routines for a soothing, unique narrative.",
-    "source": "planner",
-    "playbook_version": 0
-  },
-  {
     "title": "Twilight in a 17th-Century Thai Floating Village",
     "topic": "17th-century Ayutthaya, Thailand: stilt houses, fishing, boat travel, silk weaving, tropical weather, evening markets",
     "why": "Unique setting with a focus on aquatic life and Southeast Asian culture, offering a fresh perspective on daily routines.",
@@ -31,6 +24,13 @@
     "title": "Twilight in a 19th-Century Ceylon Tea Plantation",
     "topic": "19th-Century Ceylon Tea Plantation: tea processing, evening meals, worker routines, nature sounds, plantation layout",
     "why": "Combines serene natural setting with unique cultural and historical elements, appealing to relaxation and curiosity.",
+    "source": "planner",
+    "playbook_version": 0
+  },
+  {
+    "title": "Twilight in a 17th-Century Thai Floating Village",
+    "topic": "Evening routines in a 17th-century Thai floating village: fishing, cooking, weaving, trade, travel by boat, and nature sounds",
+    "why": "Combines unique setting with serene activities, appealing to viewers seeking calm and cultural immersion.",
     "source": "planner",
     "playbook_version": 0
   }
